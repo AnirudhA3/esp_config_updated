@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../esp_config"
+		},
+		{
+			"name": "esp_config_updated",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
